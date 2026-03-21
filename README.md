@@ -1,2 +1,3 @@
-# nova-social-platform-ssmy
-A social networking platform for modern development workflows
+# Nova Social Platform Ssmy
+
+A social networking platform for modern development workflows.
